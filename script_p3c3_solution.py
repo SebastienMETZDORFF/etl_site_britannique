@@ -22,7 +22,7 @@ def transformer(element):
 def charger(donnees):
     en_tete = ["titre", "description"]
     # création du fichier data.csv
-    with open("data.csv", "w", newline="") as fichier_csv:
+    with open("data.csv", "w", newline="", encoding="utf-8") as fichier_csv:
         writer = csv.writer(fichier_csv, delimiter=",")
         writer.writerow(en_tete)
 
